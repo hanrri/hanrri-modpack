@@ -1,0 +1,8 @@
+name = "veinminer-client-neoforge-2.14.1+1.21.1"
+filename = "veinminer-client-neoforge-2.14.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dxa0Bm8m/versions/5yuy75Ma/veinminer-client-neoforge-2.14.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "d872aafe11001d5a2795ed22419062d23109138c4c3990ef67bfe75d769b770b884db8bbb83ef4cdbd1de1ebc02c8399a2b140120d2a1d2b561115b5a7c78269"

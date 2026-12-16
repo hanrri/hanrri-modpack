@@ -1,0 +1,8 @@
+name = "immersiveores-1.21.1-1.2.1"
+filename = "immersiveores-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F9Vuwq3S/versions/X874W32C/immersiveores-1.21.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "ecc57f34fce49248b8b09d99c73c0fe6c4e39334cf796fe9a3ed694a629e63bdc7fa9c3412939313796d4106987b750b87d574b9dee3f076b8a86142c37080a5"

@@ -1,0 +1,13 @@
+name = "Hanrri Tech & Adventure 1.21.1"
+author = "hanrri"
+version = "1.8.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "25ce1f99883c9ca5e1cd1afdecea613a88ed092448f1b18fbc0ab06aa4c58bdc"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

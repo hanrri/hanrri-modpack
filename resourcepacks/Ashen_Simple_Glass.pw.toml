@@ -1,0 +1,8 @@
+name = "Ashen_Simple_Glass"
+filename = "Ashen_Simple_Glass.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZeRQIPEB/versions/frsnxZNz/Ashen_Simple_Glass.zip"
+hash-format = "sha512"
+hash = "614f70fa3481df058c9acfa7d9ea11319e487d084970cc68f920f6492a04f6bfc5fb2c244bc2b69ff4cbbd9a3be69001d62d284dfac1cd43cffc4f85647a4b4e"
