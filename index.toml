@@ -186,6 +186,11 @@ hash = "8a2c923e53ad6833c00a0e9e2b335203fe9e119df1d0015c0d04adb217cb0c60"
 metafile = true
 
 [[files]]
+file = "mods/architectury-13.0.12-neoforge.pw.toml"
+hash = "e18d0651d9641d0d685d184ff9d0bd5f3eb78c0799e647299d7ef4e84cbff216"
+metafile = true
+
+[[files]]
 file = "mods/artifacts-neoforge-13.2.5.pw.toml"
 hash = "a29918d79206bede1da7397d79eef54323fd73efb8d4f7a828143ecc816e9ef3"
 metafile = true

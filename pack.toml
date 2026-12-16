@@ -1,12 +1,12 @@
 name = "Hanrri Tech & Adventure 1.21.1"
 author = "hanrri"
-version = "1.8.0"
+version = "1.8.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "25ce1f99883c9ca5e1cd1afdecea613a88ed092448f1b18fbc0ab06aa4c58bdc"
+hash = "9b870d595541a9b0793c4763ccbfd2d33ed1bbed4d1643f50b7afb208bef67f7"
 
 [versions]
 minecraft = "1.21.1"
