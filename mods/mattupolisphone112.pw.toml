@@ -1,0 +1,8 @@
+name = "mattupolisphone112"
+filename = "mattupolisphone112.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sWRStFpH/versions/dJNuOIvA/mattupolisphone112.jar"
+hash-format = "sha512"
+hash = "b94906807cb221c58fbee45c1c455a41c56807dce6ef12370a418dae250613378cc17b82afa70b6fed8193708b7b4ed75735b87ad3fbdc0f2fbba6f6ef04d16a"
